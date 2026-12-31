@@ -1,1 +1,169 @@
-
+{
+    "name": "Horse",
+    "author": "Dric4rt MAJ 23/09/2026",
+    "url": "https://02590.pages-perso.free.fr/w3u/horse.json",
+    "image": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHIwencwczc1ODdtYjk5MnkzYmFiaXFtcGl0bjQ0anNycmR6MHlpNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8RxCFgu88jUbe/giphy.gif",
+    "info": "Dric4rt,for you to enjoy",
+    "stations": [
+        {
+            "name": "LE GRAND DIRECT",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/grand-direct-aquidia.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8"
+        },
+        {
+            "name": "RACING GALOP",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/RACING_GALOP.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racinggalop.m3u8"
+        },
+        {
+            "name": "RACING MAG",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/RACING-MAG.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racingmag.m3u8"
+        },
+        {
+            "name": "RACING TROT",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/RACING_trot.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racingtrot.m3u8"
+        },
+        {
+            "name": "RACING 1",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R1.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing1.m3u8"
+        },
+        {
+            "name": "RACING 2",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R2.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing2.m3u8"
+        },
+        {
+            "name": "RACING 3",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R3.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing3.m3u8"
+        },
+        {
+            "name": "RACING 4",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R4.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing4.m3u8"
+        },
+        {
+            "name": "RACING 5",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R5.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing5.m3u8"
+        },
+        {
+            "name": "RACING 6",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R6.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing6.m3u8"
+        },
+        {
+            "name": "RACING 7",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R7.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing7.m3u8"
+        },
+        {
+            "name": "RACING 8",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/R8.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racing8.m3u8"
+        },
+        {
+            "name": "REGION 1",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg1.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region01.m3u8"
+        },
+        {
+            "name": "REGION 2",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg2.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region02.m3u8"
+        },
+        {
+            "name": "REGION 3",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg3.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region03.m3u8"
+        },
+        {
+            "name": "REGION 4",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg4.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region04.m3u8"
+        },
+        {
+            "name": "REGION 5",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg5.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region05.m3u8"
+        },
+        {
+            "name": "REGION 6 ]",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg6.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region06.m3u8"
+        },
+        {
+            "name": "REGION 7 ",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg7.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region07.m3u8"
+        },
+        {
+            "name": "REGION 8",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg8.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region08.m3u8"
+        },
+        {
+            "name": "REGION 9",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg9.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region09.m3u8"
+        },
+        {
+            "name": "REGION 10",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg10.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region10.m3u8"
+        },
+        {
+            "name": "REGION 11",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg11.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region11.m3u8"
+        },
+        {
+            "name": "REGION 12",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg12.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region12.m3u8"
+        },
+        {
+            "name": "REGION 13",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg13.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region13.m3u8"
+        },
+        {
+            "name": "REGION 14",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg14.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region14.m3u8"
+        },
+        {
+            "name": "REGION 15",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg15.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region15.m3u8"
+        },
+        {
+            "name": "REGION 16",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/reg16.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/region16.m3u8"
+        },
+        {
+            "name": "ÉQUIDIA",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/equidia-chaine.png",
+            "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8"
+        },
+        {
+            "name": "HORSE & COUNTRY TV",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/Horseandcountry.png",
+            "url": "https://hnc-free-viewlift.amagi.tv/playlist1080_P.m3u8"
+        },
+        {
+            "name": "HORSE TV",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/HORSE_TV.png",
+            "url": "https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8"
+        },
+        {
+            "name": "CLIPMYHORSE TV HD",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/CLIPMYHORSE.jpg",
+            "url": "https://fhdlinear.live.clipmyhorse.tv/h264_480p/variant.m3u8"
+        }
+    ]
+}
