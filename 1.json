@@ -8,22 +8,22 @@
     {
       "name": "Sports",
       "image": "https://dric4rt.pages-perso.free.fr/IMG/sportus.gif",
-      "url": "https://raw.githubusercontent.com/TON-PSEUDO/w3u-listes/main/sports.json"
+      "url": "https://raw.githubusercontent.com/lulu123456789/w3u-listes/main/sports.json"
     },
     {
       "name": "Horse",
       "image": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHIwencwczc1ODdtYjk5MnkzYmFiaXFtcGl0bjQ0anNycmR6MHlpNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8RxCFgu88jUbe/giphy.gif",
-      "url": "https://raw.githubusercontent.com/TON-PSEUDO/w3u-listes/main/horse.json"
+      "url": "https://raw.githubusercontent.com/lulu123456789/w3u-listes/main/horse.json"
     },
     {
       "name": "Muzik",
       "image": "https://dric4rt.pages-perso.free.fr/IMG/mtv.gif",
-      "url": "https://raw.githubusercontent.com/TON-PSEUDO/w3u-listes/main/muzik.json"
+      "url": "https://raw.githubusercontent.com/lulu123456789/w3u-listes/main/muzik.json"
     },
     {
       "name": "Locales TV",
       "image": "https://i.gifer.com/GE31.gif",
-      "url": "https://raw.githubusercontent.com/TON-PSEUDO/w3u-listes/main/LocalTV.json"
+      "url": "https://raw.githubusercontent.com/lulu123456789/w3u-listes/main/LocalTV.json"
     }
   ]
 }
