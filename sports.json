@@ -1,1 +1,353 @@
-
+{
+    "name": "Sp0rts",
+    "author": "Dric4rt MAJ 01/11/2026",
+    "url": "https://dric4rt.pages-perso.free.fr/sports.json",
+    "image": "https://dric4rt.pages-perso.free.fr/IMG/sportus.gif",
+    "info": "Dric4rt,for you to enjoy",
+    "groups": [
+        {
+            "name": "BeinSport",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/bein.gif",
+            "stations": [
+                {
+                    "name": "BEIN SPORTS 1",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein1.png",
+                    "url": "https://cartelive.club/player/2/1"
+                },
+                {
+                    "name": "BEIN SPORTS 2",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein2.png",
+                    "url": "https://cartelive.club/player/2/2"
+                },
+                {
+                    "name": "BEIN SPORTS 3",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein3.png",
+                    "url": "https://cartelive.club/player/2/3"
+                },
+                {
+                    "name": "BEIN SPORTS Max 4",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein4.png",
+                    "url": "https://cartelive.club/player/2/4"
+                },
+                {
+                    "name": "BEIN SPORTS Max 5",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein5.png",
+                    "url": "https://cartelive.club/player/2/5"
+                },
+                {
+                    "name": "BEIN SPORTS Max 6",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein6.png",
+                    "url": "https://cartelive.club/player/2/6"
+                },
+                {
+                    "name": "BEIN SPORTS Max 7",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein7.png",
+                    "url": "https://cartelive.club/player/2/7"
+                },
+                {
+                    "name": "BEIN SPORTS Max 8",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein8.png",
+                    "url": "https://cartelive.club/player/2/8"
+                },
+                {
+                    "name": "BEIN SPORTS Max 9",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein9.png",
+                    "url": "https://cartelive.club/player/2/9"
+                },
+                {
+                    "name": "BEIN SPORTS Max 10",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/bein10.png",
+                    "url": "https://cartelive.club/player/2/10"
+                }
+            ]
+        },
+        {
+            "name": "Canal Sport",
+            "image": "http://dric4rt.free.fr/IMG/canal+.gif",
+            "stations": [
+                {
+                    "name": "CANAL+",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/Chaine_canal%2B.png",
+                    "url": "https://cartelive.club/player/2/11"
+                },
+                {
+                    "name": "CANAL+ FOOT",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/C%2B_Foot.png",
+                    "url": "https://cartelive.club/player/2/12"
+                },
+                {
+                    "name": "CANAL+ SPORT",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/canal-plus-sport.png",
+                    "url": "https://cartelive.club/player/2/13"
+                },
+                {
+                    "name": "CANAL+ SPORT 360",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/Canal%2B360.png",
+                    "url": "https://cartelive.club/player/2/14"
+                }
+            ]
+        },
+        {
+            "name": "Eurosport",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/Logo-de-Eurosport.png",
+            "stations": [
+                {
+                    "name": "EUROSPORT 1",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/Eurosport.png",
+                    "url": "https://cartelive.club/player/2/15"
+                },
+                {
+                    "name": "EUROSPORT 2",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/eurosport-2-logo.png",
+                    "url": "https://cartelive.club/player/2/16"
+                },
+                {
+                    "name": "EUROSPORT",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/EUROSPORT.png",
+                    "url": "https://cartelive.club/player/2/22"
+                }
+            ]
+        },
+        {
+            "name": "Ligue 1+",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue1.png",
+            "stations": [
+                {
+                    "name": "Ligue 1+",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus.png",
+                    "url": "https://cartelive.club/player/2/20"
+                },
+                {
+                    "name": "Ligue 1+ (alternative)",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus.png",
+                    "url": "https://cartelive.club/player/2/31"
+                },
+                {
+                    "name": "Ligue 1+ 2",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-2.png",
+                    "url": "https://cartelive.club/player/2/21"
+                },
+                {
+                    "name": "Ligue 1+ 3",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-3.png",
+                    "url": "https://cartelive.club/player/2/33"
+                },
+                {
+                    "name": "Ligue 1+ 4",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-4.png",
+                    "url": "https://cartelive.club/player/2/34"
+                },
+                {
+                    "name": "Ligue 1+ 5",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-5.png",
+                    "url": "https://cartelive.club/player/2/35"
+                },
+                {
+                    "name": "Ligue 1+ 6",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-6.png",
+                    "url": "https://cartelive.club/player/2/36"
+                },
+                {
+                    "name": "Ligue 1+ 7",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-7.png",
+                    "url": "https://cartelive.club/player/2/37"
+                },
+                {
+                    "name": "Ligue 1+ 8",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-8.png",
+                    "url": "https://cartelive.club/player/2/38"
+                },
+                {
+                    "name": "Ligue 1+ 9",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-9.png",
+                    "url": "https://cartelive.club/player/2/39"
+                },
+                {
+                    "name": "Ligue 1+ 10",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ligue-1-plus-10.png",
+                    "url": "https://cartelive.club/player/2/40"
+                }
+            ]
+        },
+        {
+            "name": "Divers Sports",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/diversport.gif",
+            "stations": [
+                {
+                    "name": "TyC Sports",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/tyc-sports.png",
+                    "url": "https://cartelive.club/player/2/77"
+                },
+                {
+                    "name": "AYM Sports",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/AYM-SPORTS.png",
+                    "url": "https://cartelive.club/player/2/105"
+                },
+                {
+                    "name": "TUDN",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/tudn-.png",
+                    "url": "https://cartelive.club/player/2/68"
+                },
+                {
+                    "name": "AUTOMOTO",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/automoto.png",
+                    "url": "https://cartelive.club/player/2/23"
+                },
+                {
+                    "name": "L'EQUIPE",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/lequipe-tv-.png",
+                    "url": "https://cartelive.club/player/2/19"
+                },
+                {
+                    "name": "RMC SPORT 1",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/rmc-sport-1.png",
+                    "url": "https://cartelive.club/player/2/17"
+                }
+            ]
+        },
+        {
+            "name": "Fox Sports",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/fox-sports-2.png",
+            "stations": [
+                {
+                    "name": "FOX SPORTS",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/foxsport1.png",
+                    "url": "https://cartelive.club/player/2/78"
+                },
+                {
+                    "name": "FOX SPORTS 2",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/foxsport2.png",
+                    "url": "https://cartelive.club/player/2/79"
+                },
+                {
+                    "name": "FOX SPORTS 3",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/foxsport3.png",
+                    "url": "https://cartelive.club/player/2/80"
+                },
+                {
+                    "name": "FOX SPORTS (alternative)",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/foxsport1.png",
+                    "url": "https://cartelive.club/player/2/101"
+                },
+                {
+                    "name": "FOX SPORTS 2 (alternative)",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/foxsport2.png",
+                    "url": "https://cartelive.club/player/2/102"
+                },
+                {
+                    "name": "FOX SPORTS 3 (alternative)",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/foxsport3.png",
+                    "url": "https://cartelive.club/player/2/103"
+                }
+            ]
+        },
+        {
+            "name": "TNT Sports",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/TNT_Sports.png",
+            "stations": [
+                {
+                    "name": "TNT SPORTS Premium",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/tnt-sports-premium.png",
+                    "url": "https://cartelive.club/player/2/75"
+                },
+                {
+                    "name": "TNT SPORTS",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/tnt-sports-logo-05.png",
+                    "url": "https://cartelive.club/player/2/83"
+                },
+                {
+                    "name": "TNT SPORTS (alternative)",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/tnt-sports.png",
+                    "url": "https://cartelive.club/player/2/85"
+                }
+            ]
+        },
+        {
+            "name": "ESPN",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-deportes-logo.png",
+            "stations": [
+                {
+                    "name": "ESPN Premium",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espnpremium.png",
+                    "url": "https://cartelive.club/player/2/76"
+                },
+                {
+                    "name": "ESPN",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-logo.png",
+                    "url": "https://cartelive.club/player/2/97"
+                },
+                {
+                    "name": "ESPN 2",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ESPN2_logo.png",
+                    "url": "https://cartelive.club/player/2/98"
+                },
+                {
+                    "name": "ESPN 3",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/ESPN_3.png",
+                    "url": "https://cartelive.club/player/2/99"
+                },
+                {
+                    "name": "ESPN 4",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn4.png",
+                    "url": "https://cartelive.club/player/2/100"
+                },
+                {
+                    "name": "ESPN vivo",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-vivo1.png",
+                    "url": "https://cartelive.club/player/2/87"
+                },
+                {
+                    "name": "ESPN 2 vivo",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-vivo2.png",
+                    "url": "https://cartelive.club/player/2/88"
+                },
+                {
+                    "name": "ESPN 3 vivo",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-vivo3.png",
+                    "url": "https://cartelive.club/player/2/89"
+                },
+                {
+                    "name": "ESPN 4 vivo",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-vivo4.png",
+                    "url": "https://cartelive.club/player/2/90"
+                },
+                {
+                    "name": "ESPN 5 vivo",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-vivo5.png",
+                    "url": "https://cartelive.club/player/2/91"
+                },
+                {
+                    "name": "ESPN 6 vivo",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-vivo6.png",
+                    "url": "https://cartelive.club/player/2/92"
+                },
+                {
+                    "name": "ESPN 7 vivo",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/espn-vivo7.png",
+                    "url": "https://cartelive.club/player/2/93"
+                }
+            ]
+        },
+        {
+            "name": "FFF TV",
+            "image": "https://dric4rt.pages-perso.free.fr/IMG/FFFTV.png",
+            "stations": [
+                {
+                    "name": "FFF TV — Direct",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/FFFTV.png",
+                    "url": "https://ffftv.banes-cedric.workers.dev/"
+                },
+                {
+                    "name": "FFF TV — Direct (secours)",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/FFFTV.png",
+                    "url": "https://www.youtube.com/embed/live_stream?channel=UCeJlXGyEl7kBgQJKADAHM3A&autoplay=1&mute=1&playsinline=1&rel=0"
+                },
+                {
+                    "name": "FFF TV — Replays",
+                    "image": "https://dric4rt.pages-perso.free.fr/IMG/FFFTV.png",
+                    "url": "https://www.youtube.com/embed/videoseries?list=UUeJlXGyEl7kBgQJKADAHM3A&rel=0&playsinline=1"
+                }
+            ]
+        }
+    ]
+}
