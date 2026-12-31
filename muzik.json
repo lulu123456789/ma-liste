@@ -1,1 +1,199 @@
-
+{ 	"name": "Zic en Clip",
+ 	"author": "dric4rt MAJ 06/04/2026",
+	 "parental": "true",
+	"image": "http://dric4rt.free.fr/IMG/mtv.gif",
+ 	"url": "http://dric4rt.free.fr/muzik.json",
+	 "info": "Dric4rt,for you to enjoy", 
+"stations": [ 
+	          {
+         "name": "DJ Music",
+         "image": "http://dric4rt.free.fr/IMG/DJ-Music.jpg",
+         "url": "https://gra1.crystalweb.net:1936/barazadjmusic/barazadjmusic/chunklist_w251145061.m3u8"
+      },
+      {
+         "name": "Greek Hits",
+         "image": "http://dric4rt.free.fr/IMG/Greek-Hits.jpg",
+         "url": "https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8"
+      },
+      {
+         "name": "80'S Music",
+         "image": "http://dric4rt.free.fr/IMG/80-music.jpg",
+         "url": "https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/chunklist_w1662500361.m3u8"
+      },
+      {
+         "name": "Enjoy the Hits",
+         "image": "http://dric4rt.free.fr/IMG/Relax-Music.jpg",
+         "url": "https://rtmp.streams.ovh:1936/barazarelax/barazarelax/chunklist_w1019103392.m3u8"
+      },
+      {
+         "name": "Greek Laika",
+         "image": "http://dric4rt.free.fr/IMG/Greek-Laika.jpg",
+         "url": "https://gra1.crystalweb.net:1936/barazatv/barazatv/chunklist_w746263557.m3u8"
+      },
+      {
+         "name": "Relax Music",
+         "image": "http://dric4rt.free.fr/IMG/Relax-Music.jpg",
+         "url": "https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8"
+      },
+            { 
+               "name": "Mooz Dance",
+               "image": "https://ritsatv.ru/files/poster/medium/700812.jpg",
+               "url": "https://rtmp.digitalbroadcast.ro/moozdance/moozdance.m3u8"
+            },
+            { 
+               "name": "Impact TV Dance",
+               "image": "https://bx-tv.com/wp-content/uploads/2021/05/Impact-TV-Dance-.jpg",
+               "url": "https://online.tvimpact.live/hls/dancetv.m3u8"
+            },
+            { 
+               "name": "N°1",
+               "image": "https://www.canliradyodinle.fm/wp-content/uploads/number-one-dance.jpg",
+               "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8"
+            },
+            { 
+               "name": "13Festival",
+               "image": "http://dric4rt.free.fr/IMG/13festival.png",
+               "url": "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8"
+            },
+            { 
+               "name": "MTV",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/MTV_Logo.svg/1280px-MTV_Logo.svg.png",
+               "url": "http://wanicelife.com:8880/DAALM9784/Y4nDeTyLXM/28158"
+            },
+            { 
+               "name": "MTV Hits",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/MTV_Hits_2021.svg/1200px-MTV_Hits_2021.svg.png",
+               "url": "http://wanicelife.com:8880/DAALM9784/Y4nDeTyLXM/28157"
+            },
+            { 
+               "name": "Trace Urban",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Trace_Urban_logo_2010.svg/2560px-Trace_Urban_logo_2010.svg.png",
+               "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8"
+            },
+            { 
+               "name": "FUN Radio",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Fun_Radio_2021_logo.png",
+               "url": "https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/funradiofr.m3u8"
+            },           
+	    { 
+               "name": "M6 Music",
+               "image": "https://upload.wikimedia.org/wikipedia/fr/3/3b/M6_Music_2018.png",
+               "url": "https://play.frembed.club/api/player.php?id=45"
+            },
+            { 
+               "name": "kronehit",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Kronehit_Logo2018_Nachtblau_rgb.svg/1280px-Kronehit_Logo2018_Nachtblau_rgb.svg.png",
+               "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8"
+            },
+            { 
+               "name": "Zoukla",
+               "image": "https://www.telezoukla.com/gallery/tv%20zoukla-ts1633041059.png",
+               "url": "https://tvradiozap.eu/1104"
+            },
+            { 
+               "name": "Vevo R&B",
+               "image": "https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC2100002JA_20241015T040410SQUARE.png",
+               "url": "https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/cb7f3e4f7b736fdb9a9b3567d0f44aa2de55628b0130823465ac5d9670cb4d0cd4bffbcab943ee4a03e24094385631004262d519ce64669e802ef716776c69108a99b265d992026eeb86092e21a3321855e71e6490650f77eeec18238c29fa2c5644a65a38167aa6953dd00a4ed5dc53d02a39fcf88e3a66644a2cc71f02b8f541a2fce84345c66cbfb10c2bc47914a5db5dccd71ba583d2498a438f75a2139891f596db168a838c62a801b279510f277fd4d27cc6cb0fe48ecd6c6ac526723c7424e7a780c14f3187404a63fbf7cab16bfa1fbcec4fe23966ed324c2eee43e2ad5fd1c6912fdacf9ded00271fb6c5556222d294cae8de004371e266c093bb56698bf9047d3dbf052afbf259e292ea1d9c8e1098fb1397bb7f1836c39407dcf54e7939d1ff29ac04e9bd8fa82f4d58660a01831083967dde3a905b0b1a07241c49038c8040d6c4a536ef8096e7f23c854061c8f98496dc063ed92d1f4fa552d1f8d162c97e0b16807caacb6c3cdb6462e444134aa9091ee1d9985556a311e53289c0fe8d2eda7afdba1ad7b932a87f354a387e934650684367d9e26a0c7f2c8d15a49bfde8790d0ffbe48dd0f41369577747094cbcebe926cfd580314b4288130770641c12a101d442d61406557d9e5080fa493cae2e1500caeb7f5153679388968484ddc50df55cdbddf2342a740830e47d55683e9de6cd6afc3e4a6c7312d55c330dee51283780fffeec978461d98f24fb6810734df1b046114702092060fdb767d859ee9667c9b8c24ec3e2885208c50baa0f1491c7cf2e9fc984d4441b9fba5d7a36c182c7a4ecaa76b2b2a2f26e968610fda09bda12a2488992c6/161/1920x1080_7333040/index.m3u80"
+            },
+            { 
+               "name": "Vevo Pop",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Vevo_logo.svg/1200px-Vevo_logo.svg.png",
+               "url": "https://tvradiozap.eu/863"
+            },
+            {
+     	       "name": "Vevo 90-00",
+   	       "image": "https://images.samsung.com/is/image/samsung/assets/fr/smart-tv/samsung-tv-plus/all-channels/update-030723/VEVEO-90s-00s.png",
+      	       "url": "https://tvradiozap.eu/855"
+   	    },
+            { 
+               "name": "Trace Latina",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/TRACE_Latina_Logo.png/1200px-TRACE_Latina_Logo.png",
+               "url": "https://tvradiozap.eu/1022"
+            },
+            { 
+               "name": "TMA",
+               "image": "https://tvradiozap.eu/tv/logos/TMA.png",
+               "url": "https://tvradiozap.eu/1082"
+            },
+            { 
+               "name": "DBM",
+               "image": "https://www.musicinafrica.net/sites/default/files/styles/profile_photo/public/images/user/201808/fbimg1523932769687.jpg",
+               "url": "https://tvradiozap.eu/1025"
+            },
+            { 
+               "name": "Fashion TV",
+               "image": "https://upload.wikimedia.org/wikipedia/fr/thumb/c/c7/Fashion_TV_Logo.png/640px-Fashion_TV_Logo.png",
+               "url": "https://fashiontv-fashiontv-1-eu.rakuten.wurl.tv/playlist.m3u8"
+            },
+            { 
+               "name": "4Fun Dance",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/4FUN_DANCE.png",
+               "url": "https://stream.4fun.tv:8888/hls/4f_high/index.m3u8"
+            },
+            { 
+               "name": "P2M TV",
+               "image": "https://p2mtv.com/wp-content/uploads/2024/12/378770087_10230686167318685_8467794003812820010_n.jpg",
+               "url": "https://vdo2.pro-fhi.net:3207/stream/play.m3u8"
+            },
+            { 
+               "name": "Qwest Jazz",
+               "image": "https://dsa26zl2umi5a.cloudfront.net/Logo_Poster_1920x1080px_Qwest_TV.jpg",
+               "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8"
+            },
+            { 
+               "name": "Muzzik ELECTRO",
+               "image": "https://bx-tv.com/wp-content/uploads/2021/10/Muzzik-ELECTRO.jpg",
+               "url": "https://muzzik-live.morescreens.com/mts-9/playlist.m3u8"
+            },
+            { 
+               "name": "Muzzik POPSTAR",
+               "image": "https://tvepg.eu/img/serbia/logo/pop_star.png",
+               "url": "https://muzzik-live.morescreens.com/mts-3/playlist.m3u8"
+            },
+            { 
+               "name": "Muzzik FLASHBACK",
+               "image": "https://cdn.prod.website-files.com/647075356a9d1c73f4a3e8b3/6475bba44b866ca5ce585c21_svi%20logoi%2005%2030-01.png",
+               "url": "https://muzzik-live.morescreens.com/mts-8/playlist.m3u8"
+            },
+            { 
+               "name": "Muzzik ROCK&ROLL",
+               "image": "https://cdn.prod.website-files.com/647075356a9d1c73f4a3e8b3/6475bc8de0efda06ada7b522_svi%20logoi%2005%2030-07.png",
+               "url": "https://muzzik-live.morescreens.com/mts-1/playlist.m3u8"
+            },
+            { 
+               "name": "Fusion TV",
+               "image": "https://la1ere.francetvinfo.fr/image/4_Ffi-_OyC8Q5la37MUkmdjqIIg/0x53:1024x629/800x450/outremer/2021/10/01/61565e68497f6_fusion-affiche-1791099.jpeg",
+               "url": "https://tvradiozap.eu/1009"
+            },
+            { 
+               "name": "Generation TV",
+               "image": "https://static.wikia.nocookie.net/logopedia/images/c/cd/GENERATIONS_TV_2018.png",
+               "url": "https://tvradiozap.eu/677"
+            },
+            { 
+               "name": "Melody",
+               "image": "https://www.lyngsat.com/logo/tv/mm/melody_fr.png",
+               "url": "https://live.creacast.com/telemelody/smil:telemelody-yjvCxE7x.smil/playlist.m3u8"
+            },
+            { 
+               "name": "A2i Music",
+               "image": "https://telepack.net/wp-content/uploads/2024/04/A2I.png",
+               "url": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8"
+            },
+            { 
+               "name": "DELUXE MUSIC Lounge",
+               "image": "https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLXM_LOUNGE_LOGO.png",
+               "url": "https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/ec8e5c43-6fae-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung"
+            },
+            { 
+               "name": "DELUXE MUSIC Rap",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Deluxe_Rap_Logo_2023.svg/1777px-Deluxe_Rap_Logo_2023.svg.png",
+               "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8"
+            },
+            { 
+               "name": "DELUXE MUSIC Winter Time",
+               "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/DELUXE_MUSIC_Logo_2019.png",
+               "url": "https://d2l1hs6hxlg3df.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pb0nloqsgtwc2/index.m3u8"
+            }
+	    ]
+}
