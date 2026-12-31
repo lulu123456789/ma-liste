@@ -1,1 +1,30 @@
+{ 	"name": "Locales TV",
+ 	"author": "dric4rt MAJ 06/04/2026",
+	 "parental": "true",
+	"image": "https://i.gifer.com/GE31.gif",
+ 	"url": "https://02590.pages-perso.free.fr/w3u/LocalTV.json",
+	 "info": "Dric4rt,for you to enjoy", 
+         "stations": [ 
+            { 
+               "name": "WEO",
+               "image": "https://dric4rt.pages-perso.free.fr/IMG/weo.png",
+               "url": "http://ultimateiptv.me:8080/cs22cs.suroot/DCV3bJ9zZ6nu/947"
+            },
+            { 
+               "name": "MATÉLÉ",
+               "image": "https://matele.tv/wp-content/uploads/2022/04/LOGO-MATELE-2021-HD-200DPI-FOND-1536x864.png",
+               "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist_w891839891.m3u8"
+            },
+            { 
+               "name": "TéléNantes",
+               "image": "https://www.selva.fr/wp-content/uploads/2018/10/logo-tn.jpg",
+               "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(eEiIaZwumnPe6xE8jEU9rLosxLnvK_bgCiLVRutNFLzfOXe7FC_kTsGRxl8w0RzqI_OT-Po54dlv9hNX43eU_YrIwgcJanc-b3SaL7-adFHa-6BZJMef1RsxMUVQ4mJ8)/dm/3/x5so98l/d/live-480.m3u8#cell=lcf-eu-north-1b"
+            },
+            { 
+               "name": "TVR",
+               "image": "https://dric4rt.pages-perso.free.fr/IMG/TVR.png",
+               "url": "https://cdn.live.easybroadcast.io/abr_corp/54_tvr_vtucuxt/corp/54_tvr_vtucuxt_1080p/chunks.m3u8"
+            }
 
+        	     ]
+}
